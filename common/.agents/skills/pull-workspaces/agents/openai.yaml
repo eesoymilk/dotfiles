@@ -1,0 +1,3 @@
+interface:
+  display_name: "Pull Workspaces"
+  short_description: "Pull every herdr workspace's main checkout and report the results"
