@@ -14,6 +14,10 @@ Search the user's artifacts for one on the same subject or work stream before ma
 If one covers it, add a tab or section there; start a new artifact only for a separate subject.
 Say which you chose, in one line.
 
+Title a new artifact `Area: Topic Kind`, such as `Kubernetes: Networking 101` or `Payments: Refund Retry Incident`.
+Area is the system or work stream the page belongs to; reuse an area from the user's existing titles when one fits.
+Kind is one of Guide (how a system works), 101 (a technology from scratch), Plan, PR, Incident, Board (a live view), Log, or Reference.
+
 ## 2. Research first
 
 - Read the real sources: the code, the PR diff and description, linked tickets, configs, logs, and the official docs of each technology involved.
