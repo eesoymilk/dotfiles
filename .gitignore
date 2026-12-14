@@ -22,3 +22,6 @@ arch/.config/waystt/.env
 
 # Python bytecode caches from the skill scripts
 __pycache__/
+
+# Dependencies of the Node skill scripts, installed on first use
+node_modules/

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Excalidraw"
+  short_description: "Draw hand-drawn Excalidraw diagrams as inline SVG plus an editable scene"
